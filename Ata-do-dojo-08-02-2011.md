@@ -1,5 +1,5 @@
 Ata do encontro dojo-parana 
-09 de Fevereiro de 2011, 20h 
+09 de Fevereiro de 2011, 20h
 Aldeia Co-Working 
 
 Linguagem Escolhida: Ruby 
