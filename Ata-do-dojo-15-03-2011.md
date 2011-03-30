@@ -4,15 +4,20 @@ Local:Aldeia Coworking
 
 Participantes: Ramiro, Raphael, Thiago, Arthur , Luan, Jonatas,Luciano,Nei,Marcelo
 
-
 Linguagens sugeridas: Python, Ruby, C++
+
 Problemas sugeridos:
--Analisando a conjectura de Collatz: http://dojopuzzles.com/problemas/exibe/analisando-a-conjectura-de-collatz/
--Caixa Eletrônico: http://dojopuzzles.com/problemas/exibe/caixa-eletronico/
--Palavras Primas: http://dojopuzzles.com/problemas/exibe/palavras-primas/
+
+* Analisando a conjectura de Collatz: [[http://dojopuzzles.com/problemas/exibe/analisando-a-conjectura-de-collatz/]]'
+
+* Caixa Eletrônico: [[http://dojopuzzles.com/problemas/exibe/caixa-eletronico/]]
+
+* Palavras Primas: [[http://dojopuzzles.com/problemas/exibe/palavras-primas/]]
+
 
 Linguagem eleita: Python com 5 votos
 Problema eleito:  Caixa Eletrônico com 6 votos.
+
 
         Pontos Positivos 
         ======================== 
@@ -24,7 +29,7 @@ Problema eleito:  Caixa Eletrônico com 6 votos.
 - Boa participação e boas sugestões. Problema bacana. Nova ferramenta para contar tempo.
 - Terminamos o problema.
 - Democracia nas escolhas.
-- A percepção da importância do Pair Programming. O TDD ficou mais claro.
+- A percepção da importância do Pair Programming.O TDD ficou mais claro.
 - Problema interessante, o timer funcionou corretamente.
 
         
