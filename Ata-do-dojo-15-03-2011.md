@@ -1,5 +1,5 @@
 Ata do encontro do Dojo-Paraná
-Terça-feira, 15 de março de 2011
+Terça-feira, 15 de março de 2011, realizado às 20:00
 Local:Aldeia Coworking
 
 Participantes: Ramiro, Raphael, Thiago, Arthur , Luan, Jonatas,Luciano,Nei,Marcelo
