@@ -22,20 +22,20 @@ o co-piloto estivesse em sua posição.
 Contamos com uma promoção do Red Bull o que garantiu a todos os 
 presentes uma lata da bebida grátis. 
 
-        Pontos Positivos 
-        ======================== 
-Os principais pontos poisitivos citados foram: A qualidade do local, 
-Red Bull distribuido gratuitamente, linguagem escolhida e o 
+##  Pontos Positivos 
+
+Os principais pontos positivos citados foram: A qualidade do local, 
+Red Bull distribuído gratuitamente, linguagem escolhida e o 
 networking. 
 
-                Transcrição 
-                ======================= 
+## Transcrição 
+
 - Resolução do problema 
 - Linguagem nova (Ruby) 
 - Local 
 - Solução diferente da conhecida 
 - Democracia 
-- Red Bull distribuido gratuitamente 
+- Red Bull distribuído gratuitamente 
 - Pontualidade 
 - Baby Steps 
 - Networking e participação de várias pessoas 
@@ -43,14 +43,14 @@ networking.
 - Coffee break realizado continuamente de modo que não atrapalhasse o 
 dojo 
 
-        Pontos Negativos 
-        ======================== 
+## Pontos Negativos 
+
 Os principais pontos negativos citados foram: A quantidade de pessoas 
 que pilotaram, o desrespeito das regras de dojo como piloto e co- 
 piloto falarem sempre em voz alta e a preparação prévia do ambiente. 
 
-                Transcrição 
-                ======================= 
+## Transcrição 
+
 - Demora para começar 
 - Várias pessoas não pilotaram 
 - Precisamos realizar mais encontros 
@@ -71,8 +71,7 @@ em voz alta, respeitarem o tempo e alguns aspectos de TDD.
 - Utilização de linguagem difundida, alguma mais desconhecida seria 
 mais interessante 
 - Tinha que ter mais Red Bull 
-- Alguem que entendesse da linguagem escolhida, poderia dar uma breve 
+- Alguém que entendesse da linguagem escolhida, poderia dar uma breve 
 explicação anteriormente 
-
 
 Responsável pela ata: Antonio Rezende Neto.
