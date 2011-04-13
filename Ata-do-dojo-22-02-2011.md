@@ -19,8 +19,7 @@ Problema eleito: contando as letras dos números.
 
 
 
-        Pontos Negativos 
-        ======================== 
+## Pontos Negativos 
 
 - Faltou uma maior explanação de cada passo que foi desenvolvido durante o
 dojo, embora isso tome mais tempo
@@ -39,9 +38,7 @@ dojo, embora isso tome mais tempo
 - Faltou explicar melhor os fundamentos de TDD.
 
 
-        Pontos Positivos 
-        ======================== 
-
+## Pontos Positivos 
 
 - Todo mundo foi para a mesa.
 - Número bom de pessoas.
