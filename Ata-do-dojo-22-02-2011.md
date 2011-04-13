@@ -62,5 +62,6 @@ dojo, embora isso tome mais tempo
 - Todos participaram.
 - Lugar (Aldeia).
 
+Fotos: http://www.flickr.com/photos/aldeiacoworking/sets/72157625998786211/
 
 Responsável pela ata: Thiago Skapata Machado.
