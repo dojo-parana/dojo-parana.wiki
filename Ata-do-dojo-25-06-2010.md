@@ -17,16 +17,14 @@ Linguagem escolhida:
    Python; Ruby; Java; C#
 
 
-       Pontos positivos
-       ================
+## Pontos positivos
 
 Entre pontos comumente destacados estão: a interação entre UFPR e UTFPR;
 tamanho dos baby steps; a troca de idéias; qualidade da solução encontrada para
 o problema; uso de Ruby.
 
 
-               Transcrição
-               =============
+## Transcrição
 
 - Comunicação das idéias gerou solução elegante
 - Novos participantes da UTFPR
@@ -56,16 +54,14 @@ o problema; uso de Ruby.
 - Gostei da alternativa de trocar a classe Romano p/ Fixnum
 
 
-       Pontos Negativos
-       ================
+## Pontos Negativos
 
 Entre os pontos comumente destacados estão: a interrupção para discussão de
 idéias não diretamente relacionadas ao problema; conversas paralelas;
 preparação do laboratório.
 
 
-               Transcrição
-               =============
+## Transcrição
 
 - Conversas Paralelas
 - Organização da Sala
@@ -94,8 +90,7 @@ preparação do laboratório.
 - Fazer sugestão de problemas e linguagens na lista e decidir durante o Dojo.
 
 
-       Parking Lot
-       ===========
+## Parking Lot
 
 Foram sugeridos para os pŕoximos encontros:
 
@@ -108,4 +103,5 @@ Foram sugeridos para os pŕoximos encontros:
 - Discussão sobre TDD no dia a dia
 
 Responsável pela ata: Eduardo Habkost
+
 Fotos: [[http://www.flickr.com/photos/ramiroluz/sets/72157624247045373/]]
