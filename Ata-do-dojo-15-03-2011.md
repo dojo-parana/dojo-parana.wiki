@@ -18,9 +18,7 @@ Problemas sugeridos:
 Linguagem eleita: Python com 5 votos
 Problema eleito:  Caixa Eletrônico com 6 votos.
 
-
-        Pontos Positivos 
-        ======================== 
+## Pontos Positivos
 
 - A linguagem é muito legal. O plugin é muito bom, muito bom mesmo, vou chegar em casa hoje e "forkear" o repositório para adicionar um monte de coisas legais. O problema foi legal.
 - Este foi meu primeiro Dojo, estava meio ansioso ou nervoso porém depois que comecei, me senti mais em casa.
@@ -33,8 +31,7 @@ Problema eleito:  Caixa Eletrônico com 6 votos.
 - Problema interessante, o timer funcionou corretamente.
 
         
-        Pontos Negativos 
-        ======================== 
+## Pontos Negativos 
 
 - Desistência de alguns participantes que confirmaram.
 - No final do algoritmo foi implementado notas de 5 e 2 ao mesmo tempo pulando assim o baby steps. Achei que as conversas ficaram um pouco dispersas.
