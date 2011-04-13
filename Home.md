@@ -1,5 +1,7 @@
 Bem vindo ao wiki do dojo-parana!
 
+Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
+
 Atas:
 
 Ata do encontro do dia 15 de março de 2011: [[Ata-do-dojo-15-03-2011]]
