@@ -73,3 +73,6 @@ mais interessante
 - Tinha que ter mais Red Bull 
 - Alguem que entendesse da linguagem escolhida, poderia dar uma breve 
 explicação anteriormente 
+
+
+Responsável pela ata: Antonio Rezende Neto.

@@ -61,3 +61,6 @@ dojo, embora isso tome mais tempo
 - Deu para entender tudo o que estava sendo feito.
 - Todos participaram.
 - Lugar (Aldeia).
+
+
+Responsável pela ata: Thiago Skapata Machado.

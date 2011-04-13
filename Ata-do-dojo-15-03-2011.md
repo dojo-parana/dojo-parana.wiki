@@ -44,3 +44,5 @@ Problema eleito:  Caixa Eletrônico com 6 votos.
 - Tempo: muito tempo para "codar" atrapalha rotatividade de participantes.
 - Python de novo. Muito tempo (7 minutos)
 - Tempo muito grande, só deu para "codar" 1 vez(7min). O formulário tinha muita gente que falou que iria. Problema acabou muito rápido.
+
+Responsável pela ata: Raphael Milani.
