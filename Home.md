@@ -4,18 +4,12 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Atas:
 
-Ata do encontro do dia 15 de março de 2011: [[Ata-do-dojo-15-03-2011]]
-
-Ata do encontro do dia 22 de fevereiro de 2011: [[Ata-do-dojo-22-02-2011]]
-
-Ata do encontro do dia 15 de fevereiro de 2011: [[Ata-do-dojo-08-02-2011]]
-
-Registro do encontro do dia 06 de agosto 2010(sem ata): [[Registro-de-dojo-06-08-2010]]
-
-Registro do encontro do dia 16 de julho 2010(sem ata): [[Registro-de-dojo-16-07-2010]]
-
-Ata do encontro do dia 25 de junho de 2010: [[Ata-do-dojo-25-06-2010]]
-
-Ata do encontro do dia 11 de junho de 2010: [[Ata-do-dojo-11-06-2010]]
-
-Ata do primeiro encontro, dia 28 de maio de 2010: [[Ata-do-dojo-28-05-2010]]
+* Ata do encontro do dia 19 de abril de 2011: [[Ata-do-dojo-19-04-2011]]
+* Ata do encontro do dia 15 de março de 2011: [[Ata-do-dojo-15-03-2011]]
+* Ata do encontro do dia 22 de fevereiro de 2011: [[Ata-do-dojo-22-02-2011]]
+* Ata do encontro do dia 15 de fevereiro de 2011: [[Ata-do-dojo-08-02-2011]]
+* Registro do encontro do dia 06 de agosto 2010(sem ata): [[Registro-de-dojo-06-08-2010]]
+* Registro do encontro do dia 16 de julho 2010(sem ata): [[Registro-de-dojo-16-07-2010]]
+* Ata do encontro do dia 25 de junho de 2010: [[Ata-do-dojo-25-06-2010]]
+* Ata do encontro do dia 11 de junho de 2010: [[Ata-do-dojo-11-06-2010]]
+* Ata do primeiro encontro, dia 28 de maio de 2010: [[Ata-do-dojo-28-05-2010]]
