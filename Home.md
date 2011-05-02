@@ -4,6 +4,7 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Atas:
 
+* Ata do encontro do dia 28 de abril de 2011: [[Ata-do-dojo-28-04-2011]]
 * Ata do encontro do dia 19 de abril de 2011: [[Ata-do-dojo-19-04-2011]]
 * Ata do encontro do dia 15 de março de 2011: [[Ata-do-dojo-15-03-2011]]
 * Ata do encontro do dia 22 de fevereiro de 2011: [[Ata-do-dojo-22-02-2011]]
