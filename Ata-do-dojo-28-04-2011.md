@@ -1,3 +1,5 @@
+Vídeo da palestra ministrada antes do dojo: [[http://www.youtube.com/watch?v=r5XzCZKD8J8]]
+
 Ata do encontro do Dojo-UTFPR Quinta-feira, 28 de abril de 2011, realizado às 20:00 Local: UTFPR Curitiba
 
 Participantes: Ramiro, Tatiane, Rodolfo, Alex, Igor, Vagner, Bruno, Henrique, Francisco, Matheus, Lucas.
