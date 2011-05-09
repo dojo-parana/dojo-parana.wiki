@@ -1,5 +1,9 @@
+* Peço desculpas por qualquer erro que esse arquivo possa conter, é minha primeira transcrição :)
+
 Ata do quarto encontro do dojo-paraná
+
 29 de março de 2011, 20h
+
 Aldeia Coworking
 
 Participantes:
