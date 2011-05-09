@@ -1,5 +1,5 @@
 Ata do quarto encontro do dojo-paraná
-25 de junho de 2010, 18h30
+29 de março de 2011, 20h
 Aldeia Coworking
 
 Participantes:
