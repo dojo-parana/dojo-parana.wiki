@@ -6,7 +6,7 @@ Anuncios:
 
 * Dojo na UTFPR, 26 de maio, 17:30. 
 
-![Anuncio, dojo UTFPR, 26-05-2011, 17:30.](dojo-26-05-2011.png)
+[[dojo-26-05-2011.png|frame|alt=Anuncio, dojo UTFPR, 26-05-2011, 17:30.]]
 
 Atas:
 
