@@ -2,6 +2,12 @@ Bem vindo ao wiki do dojo-parana!
 
 Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
+Anuncios:
+
+* Dojo na UTFPR, 26 de maio, 17:30. 
+
+![Anuncio, dojo UTFPR, 26-05-2011, 17:30.](dojo-26-05-2011.png)
+
 Atas:
 
 * Ata do encontro do dia 29 de maio de 2011: [[Ata-do-dojo-24-05-2011]]
