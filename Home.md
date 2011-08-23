@@ -4,6 +4,10 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Anuncios:
 
+* Dojo na UTFPR, 24 de agosto, 18:40. 
+
+[[dojo-24-08-2011.png|frame|alt=Anuncio, dojo UTFPR, 24-08-2011, 18:40.]]
+
 * Dojo na UTFPR, 26 de maio, 17:30. 
 
 [[dojo-26-05-2011.png|frame|alt=Anuncio, dojo UTFPR, 26-05-2011, 17:30.]]
