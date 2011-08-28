@@ -2,18 +2,13 @@ Bem vindo ao wiki do dojo-parana!
 
 Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
-Anuncios:
+Próximo encontro: Ainda não definido.
 
-* Dojo na UTFPR, 24 de agosto, 18:40. 
 
-[[dojo-24-08-2011.png|frame|alt=Anuncio, dojo UTFPR, 24-08-2011, 18:40.]]
-
-* Dojo na UTFPR, 26 de maio, 17:30. 
-
-[[dojo-26-05-2011.png|frame|alt=Anuncio, dojo UTFPR, 26-05-2011, 17:30.]]
 
 Atas:
 
+* Ata do encontro do dia 24 de agosto de 2011: [[Ata-do-dojo-24-08-2011]]
 * Ata do encontro do dia 29 de maio de 2011: [[Ata-do-dojo-24-05-2011]]
 * Ata do encontro do dia 28 de abril de 2011: [[Ata-do-dojo-28-04-2011]]
 * Ata do encontro do dia 19 de abril de 2011: [[Ata-do-dojo-19-04-2011]]
@@ -28,4 +23,14 @@ Atas:
 * Ata do encontro do dia 25 de junho de 2010: [[Ata-do-dojo-25-06-2010]]
 * Ata do encontro do dia 11 de junho de 2010: [[Ata-do-dojo-11-06-2010]]
 * Ata do primeiro encontro, dia 28 de maio de 2010: [[Ata-do-dojo-28-05-2010]]
+
+Anuncios passados:
+
+* Dojo na UTFPR, 24 de agosto, 18:40. 
+
+[[dojo-24-08-2011.png|frame|alt=Anuncio, dojo UTFPR, 24-08-2011, 18:40.]]
+
+* Dojo na UTFPR, 26 de maio, 17:30. 
+
+[[dojo-26-05-2011.png|frame|alt=Anuncio, dojo UTFPR, 26-05-2011, 17:30.]]
 
