@@ -1,4 +1,4 @@
-# Ata do dojo 28 08 2011
+# Ata do dojo 24 08 2011
 Ata do encontro do Dojo-UTFPR Quarta-feira, 24 de agosto de 2011, realizado às 18:40 Local: UTFPR Curitiba
 
 # Participantes:
