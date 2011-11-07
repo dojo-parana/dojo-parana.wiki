@@ -8,6 +8,7 @@ Próximo encontro: Ainda não definido.
 
 Atas:
 
+* Ata do encontro do dia 27 de outubro de 2011: [[Ata-do-dojo-27-10-2011]]
 * Ata do encontro do dia 24 de agosto de 2011: [[Ata-do-dojo-24-08-2011]]
 * Ata do encontro do dia 29 de maio de 2011: [[Ata-do-dojo-24-05-2011]]
 * Ata do encontro do dia 28 de abril de 2011: [[Ata-do-dojo-28-04-2011]]
