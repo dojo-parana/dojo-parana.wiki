@@ -2,13 +2,9 @@ Bem vindo ao wiki do dojo-parana!
 
 Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
-Próximo encontro: Sexta feira, 09 de dezembro, FESP-PR, 19:00h. Mapa - [[http://g.co/maps/6m5wf]]
-
-[[dojo_fesp_dezembro.png|frame|alt=Anuncio, dojo FESP, 09-12-2011, 19:00.]]
-
-
 Atas:
 
+* Ata do encontro do dia 09 de dezembro de 2011: [[Ata-do-dojo-09-12-2011]]
 * Ata do encontro do dia 27 de outubro de 2011: [[Ata-do-dojo-27-10-2011]]
 * Ata do encontro do dia 24 de agosto de 2011: [[Ata-do-dojo-24-08-2011]]
 * Ata do encontro do dia 29 de maio de 2011: [[Ata-do-dojo-24-05-2011]]
