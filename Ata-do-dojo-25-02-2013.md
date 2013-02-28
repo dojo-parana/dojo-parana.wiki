@@ -19,7 +19,7 @@ Probelmas:
 
 O Dojo teve início às 19:00h. Inicialmente os participantes
 colaboraram preenchendo um questionário referente à pesquisa
-academica de um integrante do grupo. Em seguida uma breve
+acadêmica de um integrante do grupo. Em seguida uma breve
 palestra sobre o dojo, alguns minutos perdidos por problemas
 com o computador e em seguida deu-se inicio à votação da
 linguagem, do problema e um debate de como seria o inicio do
@@ -29,7 +29,7 @@ versão, git.
 
 Participantes: Ramiro, Osvaldo, Bogdano, Raphael, Juliano,
 Jean, Rafael, Isis, Marcelo, Felipe, Gustavo, Paulo, Cleverson,
-Cassio, Everaldo, Kalecser.
+Cassio, Everaldo, Kalecser, Rudimar.
 
 ##  Pontos Positivos
 
@@ -66,7 +66,7 @@ Cassio, Everaldo, Kalecser.
 - Gedit não é legal
 
 Observações adicionais: Fomos fazer um lanche depois do encontro numa
-lanchonte próxima. O teclado usado era para iMac, rodando linux,
+lanchonete próxima. O teclado usado era para iMac, rodando linux,
 algumas teclas não funcionaram direito. Acreditamos que haja algum
 equivoco na descrição do problema, de acordo com o enunciado não
 encontramos um valor adequado para os livros - valor esperado.
