@@ -4,6 +4,7 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Atas:
 
+* Ata do encontro do dia 15 de abril de 2013: [[Ata-do-dojo-15-04-2013]]
 * Ata do encontro do dia 25 de fevereiro de 2013: [[Ata-do-dojo-25-02-2013]]
 * Ata do encontro do dia 09 de dezembro de 2011: [[Ata-do-dojo-09-12-2011]]
 * Ata do encontro do dia 27 de outubro de 2011: [[Ata-do-dojo-27-10-2011]]
@@ -32,4 +33,3 @@ Anuncios passados:
 * Dojo na UTFPR, 26 de maio, 17:30.
 
 [[dojo-26-05-2011.png|frame|alt=Anuncio, dojo UTFPR, 26-05-2011, 17:30.]]
-
