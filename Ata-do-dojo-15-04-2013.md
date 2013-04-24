@@ -1,14 +1,16 @@
-Ata do encontro do dojo de fevereiro na Aldeia Coworking
+# Ata do encontro do dojo de fevereiro na Aldeia Coworking
+
 15 de Abril de 2013, 19h
+
 Aldeia Coworking, Curitiba, Paraná
 
-Linguagens:
+## Linguagens:
 
 - Python
 - Perl *
 - Ruby
 
-Problemas:
+## Problemas:
 
 - OCR Bancário *
   http://dojopuzzles.com/problemas/exibe/ocr-bancario/
