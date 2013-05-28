@@ -1,4 +1,4 @@
-# Ata do encontro do dojo de fevereiro na Aldeia Coworking
+# Ata do encontro do dojo de abril de 2013 na Aldeia Coworking
 
 15 de Abril de 2013, 19h
 
