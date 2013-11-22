@@ -4,6 +4,7 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Atas:
 
+* Ata do encontro do dia 21 de novembro de 2013: [[Ata-do-dojo-21-11-2013]]
 * Ata do encontro do dia 27 de maio de 2013: [[Ata-do-dojo-27-05-2013]]
 * Ata do encontro do dia 15 de abril de 2013: [[Ata-do-dojo-15-04-2013]]
 * Ata do encontro do dia 25 de fevereiro de 2013: [[Ata-do-dojo-25-02-2013]]
