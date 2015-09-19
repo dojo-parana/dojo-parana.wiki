@@ -4,6 +4,7 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Atas:
 
+* Ata do encontro do dia 19 de setembro de 2015 - SoftwareFreedomDay 2015: [[Ata-do-dojo-19-09-2015]]
 * Ata do encontro do dia 20 de maio de 2015 - SASI Unibrasil: [[Ata-do-dojo-20-05-2015]]
 * Ata do encontro do dia 25 de abril de 2015 - Flisol: [[Ata-do-dojo-25-04-2015]]
 * Ata do encontro do dia 31 de maio de 2014: [[Ata-do-dojo-31-05-2014]]
