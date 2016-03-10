@@ -10,3 +10,4 @@ http://dojopuzzles.com/problemas/exibe/caixa-eletronico/
 Encontre o telefone: II 
 http://dojopuzzles.com/problemas/exibe/encontre-o-telefone/
 
+Esse encontro não teve restrospectiva.
