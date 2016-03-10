@@ -4,6 +4,7 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Atas:
 
+* Ata do encontro do dia 09 de março de 2016 - Dojo na Olist: [[Ata-do-dojo-09-03-2016]]
 * Ata do encontro do dia 17 de fevereiro de 2016 - Dojo na Olist: [[Ata-do-dojo-17-02-2016]]
 * Ata do encontro do dia 19 de setembro de 2015 - SoftwareFreedomDay 2015: [[Ata-do-dojo-19-09-2015]]
 * Ata do encontro do dia 20 de maio de 2015 - SASI Unibrasil: [[Ata-do-dojo-20-05-2015]]
