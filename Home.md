@@ -4,6 +4,7 @@ Lista de discussão do grupo: [[http://groups.google.com/group/dojo-parana]]
 
 Atas:
 
+* Ata do encontro do dia 29 de setembro de 2017 - Dojo no FTSL: [[Ata-do-dojo-29-09-2017]]
 * Ata do encontro do dia 09 de junho de 2016 - Dojo no Positivo: [[Ata-do-dojo-09-06-2016]]
 * Ata do encontro do dia 16 de abril de 2016 - Dojo no FLISOL: [[Ata-do-dojo-16-04-2016]]
 * Ata do encontro do dia 09 de março de 2016 - Dojo na Olist: [[Ata-do-dojo-09-03-2016]]
